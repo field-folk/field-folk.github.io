@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>知り合い - フィールドフォーク</title>
+<meta name="description" content="沼田謙二朗が会った人と、その人について書いたこと。">
+<meta property="og:title" content="知り合い　フィールドフォーク"><meta property="og:type" content="website"><meta property="og:url" content="https://field-folk.github.io/shiriai/"><meta property="og:image" content="https://field-folk.github.io/photos/koshigaya-2022-10-24-gonin.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon.png?v=2"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1e1c19;--sub:#625d55;--line:#d8d3ca;--shu:#a23219;--umi:#bfdde6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:12px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.85 "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.m,h1,h2,.koto{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:#a89f91}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--shu);outline-offset:2px}
+.w{max-width:960px;margin:0 auto;padding:0 clamp(1.1rem,4vw,1.5rem)}
+.ue{padding-top:.7rem;font-size:.9rem}
+h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.3;margin:0}
+h2{font-size:1.35rem;line-height:1.45;margin:0 0 .8rem}
+.small{font-size:.84rem;color:var(--sub);line-height:1.75}
+.btn{display:inline-block;min-height:44px;padding:.45rem 1.1rem;border:1.5px solid var(--ink);background:#fff;text-decoration:none;font-weight:700}
+.btn:hover{background:var(--ink);color:#fff}
+
+.atama{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
+/* マップ */
+#mado{position:relative;height:min(68vh,620px);min-height:430px;overflow:hidden;background:var(--umi);border-block:2px solid var(--ink);touch-action:none;user-select:none;-webkit-user-select:none}
+#sekai{position:absolute;left:0;top:0;width:1500px;height:1500px;transform-origin:0 0;will-change:transform}
+#sekai>svg{position:absolute;inset:0;overflow:visible;width:100%;height:100%}
+.tochi{position:absolute;transform:translate(-50%,-50%);font-weight:700;font-size:21px;line-height:1.35;white-space:nowrap;text-align:center;pointer-events:none}
+.tochi span{display:block;font-size:15px;font-weight:400;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+.hito{position:absolute;width:104px;margin:-92px 0 0 -52px;padding:0;border:0;background:none;text-align:center;line-height:1.3}
+.hito svg{display:block;width:62px;height:78px;margin:0 auto}
+.hito path,.hito circle{fill:#fff;stroke:var(--ink);stroke-width:3.5;stroke-dasharray:7 6;stroke-linecap:round}
+.hito b{display:inline-block;padding:1px 7px;background:#fff;border:1.5px solid var(--ink);font-size:15px;white-space:nowrap}
+.hito.atta path,.hito.atta circle{stroke-dasharray:none}
+.hito.chikai b{background:var(--shu);border-color:var(--shu);color:#fff}
+#ore{position:absolute;width:74px;margin:-102px 0 0 -37px;pointer-events:none;z-index:3}
+#ore img{display:block;width:100%}
+#ore.aruku img{animation:aruku .34s steps(2,jump-none) infinite alternate}
+@keyframes aruku{from{transform:rotate(-5deg)}to{transform:rotate(5deg) translateY(-5px)}}
+#ore::after{content:"";position:absolute;left:16%;right:16%;bottom:-5px;height:8px;border-radius:50%;background:rgba(30,28,25,.18);z-index:-1}
+@media(prefers-reduced-motion:reduce){#ore.aruku img{animation:none}}
+#pad{position:absolute;right:12px;bottom:12px;display:grid;grid-template:repeat(3,46px)/repeat(3,46px);z-index:5}
+#pad button{border:1.5px solid var(--ink);background:rgba(255,255,255,.92);padding:0;font-size:17px;touch-action:none}
+#pad button:active{background:var(--ink);color:#fff}
+#pad [data-k=u]{grid-area:1/2}#pad [data-k=l]{grid-area:2/1}#pad [data-k=r]{grid-area:2/3}#pad [data-k=d]{grid-area:3/2}
+@media(hover:hover) and (min-width:800px){#pad{display:none}}
+#serifu{position:absolute;left:12px;right:12px;top:12px;max-width:640px;margin:0 auto;padding:.8rem 1rem .9rem;background:#fff;border:2.5px solid var(--ink);outline:2px solid #fff;z-index:6;user-select:text;-webkit-user-select:text;touch-action:auto}
+#serifu .na{font-weight:700;margin:0;padding-right:2.4rem;line-height:1.5}
+#serifu .koto{margin:.25rem 0 .35rem;font-size:1.04rem;font-weight:500;line-height:1.75;white-space:pre-line}
+#serifu .small{margin:0 0 .5rem}
+.x{position:absolute;top:0;right:0;width:44px;height:44px;border:0;background:none;font-size:1.2rem}
+/* ステータス */
+dialog{border:2.5px solid var(--ink);padding:1.2rem 1.3rem 1.4rem;width:min(430px,calc(100vw - 28px));max-height:90vh;color:var(--ink);background:#fff}
+dialog::backdrop{background:rgba(30,28,25,.55)}
+.st-h{display:grid;grid-template-columns:84px 1fr;gap:1rem;align-items:center;margin-bottom:.8rem}
+.st-h img{width:100%}.st-h p{margin:0;line-height:1.65}
+.st{width:100%;border-collapse:collapse}
+.st td{border-top:1px solid var(--line);padding:.42rem 0;line-height:1.5;vertical-align:baseline}
+.st td:first-child{width:6.5em;font-weight:700}.st td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+/* 一覧 */
+.sec{padding:2rem 0}
+.kan{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2.2rem}
+.kan blockquote,.ev blockquote{margin:0}
+.koto{font-weight:700;font-size:1.12rem;line-height:1.85}
+.meibo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:2.2rem}
+.meibo li{display:flex;align-items:baseline;gap:.8rem;border-top:1px solid var(--line);padding:.6rem 0}
+.meibo b{flex:none}.meibo .small{flex:1}.meibo i{flex:none;font-style:normal;font-size:.84rem;color:var(--sub)}
+.meibo i.on{color:var(--shu);font-weight:700}
+@media(max-width:700px){.kan,.meibo{grid-template-columns:minmax(0,1fr)}}
+/* 人のページ */
+.hyo{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:end;padding:1.2rem 0 2rem}
+.hyo img{width:100%;display:block}
+.hyo h1{font-size:clamp(2.2rem,9vw,3.6rem);margin:0 0 .6rem}
+.hyo .koto{margin:0 0 .4rem;font-size:1.2rem}
+.ev{border-top:1px solid var(--ink);padding:1.1rem 0 2.2rem;display:grid;grid-template-columns:200px minmax(0,1fr);gap:.6rem 2rem}
+.ev h3{margin:0;font-size:1rem;line-height:1.6}.ev h3 span{display:block;font-weight:400;font-size:.88rem;color:var(--sub)}
+.ev .koto{margin:0;white-space:pre-line}.ev p.small{margin:.25rem 0 0}.ev p{margin:0}
+.shashin{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.shashin figure{margin:0;flex:0 1 auto}.shashin img{display:block;height:clamp(150px,27vw,235px);width:auto;max-width:100%;object-fit:contain}
+.shashin figcaption{font-size:.8rem;color:var(--sub);line-height:1.6;margin-top:.25rem}
+@media(max-width:700px){.hyo,.ev{grid-template-columns:minmax(0,1fr)}.hyo{gap:1rem}}
+footer{border-top:1px solid var(--line);padding:1.3rem 0 3rem}
+</style></head><body>
+<div class="w ue"><a href="../">フィールドフォーク</a></div>
+
+<main id="v-map">
+<div class="w atama"><h1>知り合い</h1><button class="btn" id="stbtn" type="button">ステータス</button></div>
+<div id="mado" tabindex="0" role="application" aria-label="知り合いのマップ。矢印キーで沼田謙二朗を歩かせる。下に、おなじ人の一覧がある">
+  <div id="sekai">
+    <svg viewBox="0 0 1500 1500" aria-hidden="true">
+      <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" id="nami"></g>
+      <g fill="#fff" stroke="#1e1c19" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-20 700C60 690 96 640 170 632C232 620 236 560 232 500C226 430 236 372 262 322C286 268 330 206 402 178C452 160 512 170 520 208C526 240 480 262 448 288C416 316 420 350 398 392C380 430 372 470 398 498C440 540 520 470 596 428C690 376 760 330 836 250C890 192 930 110 960 -260L1380 -260C1372 90 1396 190 1380 300C1368 390 1330 470 1322 556C1314 640 1352 700 1400 752C1432 790 1400 850 1370 920C1340 1000 1330 1090 1290 1160C1262 1212 1200 1270 1150 1290C1112 1302 1092 1270 1100 1232C1108 1190 1086 1160 1062 1128C1040 1096 1062 1050 1084 1016C1098 992 1080 968 1050 964C1000 958 948 972 916 1004C884 1040 900 1090 880 1130C862 1160 830 1146 816 1112C798 1074 760 1060 706 1066C640 1072 610 1130 560 1150C520 1164 500 1120 480 1080C440 1010 340 1000 240 1016C150 1030 60 1010 -20 1030Z"/>
+        <path d="M150 1392C176 1366 214 1370 236 1340C256 1310 292 1300 322 1270C340 1250 372 1238 384 1256C394 1276 366 1296 350 1318C334 1342 338 1366 312 1380C284 1394 262 1390 244 1412C224 1434 190 1450 166 1438C146 1428 138 1408 150 1392Z"/>
+      </g>
+      <g fill="none" stroke="#1e1c19" stroke-width="4" stroke-dasharray="3 15" stroke-linecap="round">
+        <path d="M1200 1080C1190 980 1160 900 1080 840S960 700 800 640"/><path d="M800 640C640 620 560 590 470 540C400 500 330 440 380 300"/><path d="M1060 830C1120 780 1150 760 1200 750"/><path d="M1010 1000C820 1240 600 1330 390 1290"/>
+      </g>
+      <g fill="none" stroke="#1e1c19" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M468 118C474 84 492 64 508 62C528 66 534 92 540 120M452 124C490 116 520 128 562 120"/>
+        <path d="M640 742l34 -46l36 46M652 740v36h48v-36M560 806l40 -58l38 58"/>
+        <path d="M1258 1010h64v54h-64zM1258 1010l12 -20h42l10 20M1276 1064v-26h18v26"/>
+      </g>
+    </svg>
+    <div id="mono"></div>
+    <div id="ore"><img src="../chara/1.svg" alt="沼田謙二朗"></div>
+  </div>
+  <div id="serifu" hidden aria-live="polite"></div>
+  <div id="pad" aria-label="歩く"><button type="button" data-k="u" aria-label="上へ">▲</button><button type="button" data-k="l" aria-label="左へ">◀</button><button type="button" data-k="r" aria-label="右へ">▶</button><button type="button" data-k="d" aria-label="下へ">▼</button></div>
+</div>
+<div class="w">
+  <p class="small" style="margin:.6rem 0 0">矢印キーか、行きたいところを押すと歩く。人に近づくと、沼田がその人について書いた言葉が出る。</p>
+  <section class="sec"><h2>出会った人　<span id="kazu"></span></h2><ul class="meibo" id="meibo"></ul></section>
+  <section class="sec" style="border-top:1px solid var(--ink)">    <div class="kan">
+      <div><blockquote class="koto">ビートルズのホームページ、ファンページを作るときにビートルズに許可取んないでしょ。勝手に作るし、勝手に写真も使いますよね。<br>（略）沼田謙二朗を勝手に写真使ってもらって構わないんですよね。それを許すのが文化です。</blockquote><p class="small">2026年12月29日の話から</p></div>
+      <div><blockquote class="koto">ライブハウスの仲間を、批評したりしたかった。（略）いろんなみんなが、固有の価値をもってます。</blockquote><p class="small"><a href="https://numaken.hatenadiary.com/entry/2026/06/14/083115" target="_blank" rel="noopener">2026年6月14日の日記</a>から</p></div>
+    </div>
+    <p>直してほしいところ、消してほしいところがあれば、すぐに直します。<a href="https://x.com/numata_kenjirou" target="_blank" rel="noopener">X</a>か<a href="https://www.instagram.com/numata_kenjirou/" target="_blank" rel="noopener">Instagram</a>のDMで。</p>
+  </section>
+</div>
+</main>
+
+<main id="v-ippei" hidden><div class="w">
+<p style="margin:1rem 0 0"><a href="#map">マップにもどる</a></p>
+<div class="hyo"><div><h1>林イッペー</h1><p class="koto">Rife on the Lockは、同い年の林イッペーくんがやってたバンド。</p></div>
+<figure style="margin:0"><img src="../photos/koshigaya-2022-10-24-gonin.jpg" alt="「新太一祭」と墨で書いた紙の前で、出演者の五人"><figcaption class="small">2022年10月24日　新太一祭　ごりごりハウス</figcaption></figure></div>
+<div id="nenpyo"></div>
+<section style="border-top:1px solid var(--ink);padding:1.2rem 0 2.2rem"><h2>撮影：林イッペー</h2>
+<div class="shashin" style="margin:0"><figure><img src="../photos/okinawa-2019-neru-1.jpg" alt="居酒屋の卓でほおづえをついて眠っている沼田謙二朗"><figcaption>沖縄で寝るおれ。</figcaption></figure><figure><img src="../photos/okinawa-2019-neru-2.jpg" alt="食堂のいすにもたれて眠っている沼田謙二朗"><figcaption>また寝るおれ。</figcaption></figure></div></section>
+</div></main>
+
+<div class="w"><footer class="small"><a href="../">フィールドフォーク</a>　言葉は、沼田謙二朗のXと公開日記から。人の姿と地図の線は仮の絵</footer></div>
+
+<dialog id="status" aria-labelledby="stna"><button class="x" type="button" id="stx" aria-label="閉じる">×</button>
+<div class="st-h"><img src="../chara/1.svg" alt=""><p><b class="m" id="stna" style="font-size:1.3rem">沼田謙二朗</b><br>40歳　千葉市生まれ</p></div>
+<table class="st"><tr><td>体力</td><td>歌の千羽鶴 22回</td></tr><tr><td>力</td><td>折り鶴 796羽</td></tr><tr><td>知力</td><td>日記本 612ページ</td></tr><tr><td>行動力</td><td>能登 6回</td></tr><tr><td>お金</td><td>投げ銭 793,614円</td></tr><tr><td>出会った人</td><td id="stk"></td></tr></table>
+<p class="small" style="margin:.7rem 0">投げ銭は、能登でライブをするためのもの。</p>
+<a class="btn" href="../#numata">これまで（年表）</a></dialog>
+
+<script>{
+const X='https://x.com/numata_kenjirou/status/',S='../#';
+const hito=[
+ {id:'yagi',na:'八木さん',ba:'珠洲　いろは書店',x:430,y:262,k:'あのポジティブさ、明るさ、おもしろさはすごい。「背中にシールついてますよ〜」って、お客さんが気軽に入ってこれる。',d:'2026年6月29日の日記',u:'https://numaken.hatenadiary.com/entry/2026/06/29/214032',s:'koshigaya'},
+ {id:'ramen',na:'らぁめんさん',ba:'越谷　ごりごりハウス',x:700,y:575,k:'というわけで一人の男が立ち上がりました\nその名はらぁめん！',d:'2022年11月6日のX',u:X+'1589078160083423234',s:'koshigaya'},
+ {id:'taichi',na:'今西太一',ba:'越谷',x:905,y:545,k:'この日の太一さんは殺気がすごかった。圧倒的ロック。',d:'2020年2月10日のX',u:X+'1226867368883654658',s:'koshigaya'},
+ {id:'ippei',na:'林イッペー',ba:'新松戸FIREBIRD',x:930,y:790,k:'見ててあだ名が思い浮かんだ。「新松戸のボランチ」、これだ！',d:'2018年7月6日のX',u:X+'1014898868796907521',p:'#ippei'},
+ {id:'tsuchiya',na:'ツチヤヒトミ',ba:'koshigaya ASYLUM 2019',x:530,y:700,k:'ツチヤヒトミさんの絵はじわじわきます。描いてる姿、絵ができあがっていく姿は、ある種の感情を引き込む要素があります。',d:'2019年4月20日のX',u:X+'1119615303598477312',s:'koshigaya'},
+ {id:'yokota',na:'横田惟一郎',ba:'松戸五香　リンネ',x:1240,y:725,k:'横田惟一郎きいていい気分になった。\n似姿感ある。\n一郎と二朗。\nしかし郎(朗)のちがいはコーヒーと麦茶くらいちがう。',d:'2018年6月30日のX',u:X+'1012740561223147520',s:'chiba'},
+ {id:'daigo',na:'ダイゴ',ba:'八柱　SUNLIT BURGER',x:1235,y:900,k:'ずっとお世話になってたダイゴ氏が独立し、はじめたお店で、やっぱりはじまった音楽イベント。',d:'2024年9月3日のX',u:X+'1830860979468706107',s:'numata'},
+ {id:'kaiho',na:'海保拓朗',ba:'千葉ANGA　瘋癲野朗のボーカル',x:1165,y:1195,k:'一緒にやっているとき、音楽を愚直に信じた。',d:'2016年12月19日のX',u:X+'810762679560212480',s:'numata'}];
+const tochi=[['能登','珠洲',300,420],['越谷','ごりごりハウス',800,700],['新松戸','FIREBIRD',985,890],['五香','リンネ',1120,690],['八柱','SUNLIT BURGER',1270,955],['千葉','ANGA',1210,1035],['沖縄','2019年2月',250,1475]];
+const nen=[
+ ['2018年4月2日','koshigaya ASYLUM','何でもない日常を切りとり、林イッペーは彼の「心地良い速度」を守る。それは世界や社会に対して彼がとる距離だ。','X','980758338542583808'],
+ ['2018年7月6日','','林イッペーくん。見ててあだ名が思い浮かんだ。「新松戸のボランチ」、これだ！サッカー日本代表で言うと柴崎、あるいは長谷部。『オーディエンス』という曲がよかった。君の目をみてるとなにか見える。協調しながらポジティブに答えを探す。イッペー選手はまず「見て」、的確なパスをくれる人なのだ。','X','1014898868796907521'],
+ ['2019年2月8日','沖縄　勝手に前夜祭！　浦添groove','ここ、沖縄。\nRife on the lock！！\nお、き、な、わ\nでグルーヴ❗','X','1093819763921276929',[['sakurazaka-2019-02-08-chirashi','クレヨンで描いた前夜祭のチラシ',''],['sakurazaka-2019-02-08-kanban','黒板の出演者の名前。いちばん上にRife on the Lock',''],['sakurazaka-yado','畳の部屋で、アイスやプリンを持って見せる四人','前夜祭のあと、いっしょの宿で']]],
+ ['2019年3月19日','林イッペー誕生祭　新松戸FIREBIRD','あったかい空気で やっておりま\nRife on the Lockなう！','X','1107984581171404801'],
+ ['2020年9月27日','','生でライブをみて、会話して人となりを知り、音源をもちかえって聞く。彼らの音楽がもっと楽しめるようになって、彼らのことがもっとわかるようになる。\n……っていうのが、「ライブハウス」で出会ったものを味わう特権だ。これこそ本当は、貴重で巨大な文化だと思う。Rife on the Lock聞くよ〜〇','X','1309944928630235136'],
+ ['2021年2月19日','林イッペー　レコ発　新松戸FIREBIRD','レコ発ってます\nひとが集ってお祝いの気持ち 楽しんで\n密じゃないよ\n林イッペー\nしみる うたってます','X','1362701649576271873'],
+ ['2022年8月13日','','空野大さんも、Rife on the Lockも、部分ソーサナーとまむ式も、かっこよかった！8月13日ありがとう！','8月14日のX','1558641961913188359'],
+ ['2022年10月24日','新太一祭　ごりごりハウス','','','',[['koshigaya-2022-10-24-kanban','ごりごりハウスの手書きの看板',''],['koshigaya-2022-10-24-chirashi','赤いちらし。出演者五人の名前','']]],
+ ['2022年12月18日','沼田謙二朗36才バースデー　新松戸FIREBIRD','Rife on the Lock「ライフ イズ なんだろう」\n（略）たくさん聴きました。永遠リピート。\nあしたどうなるか。','12月17日のX','1604111278779535361',[['tanjobi-2022-minna','市松の床に集まった人たち十七人','']]],
+ ['2026年11月29日','土浦　LEO’s','LEO\'sよかった。イッペーくん、よかったなあ。感じ入った。','日記','https://numaken.hatenadiary.com/entry/2026/11/29/104347']];
+const $=i=>document.getElementById(i),mado=$('mado'),sekai=$('sekai'),ore=$('ore'),serifu=$('serifu');
+const link=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+$('nenpyo').innerHTML=nen.map(([d,w,k,t,u,f])=>`<div class="ev"><h3>${d}<span>${w}</span></h3><div>${k?`<blockquote class="koto">${k}</blockquote><p class="small">${link(u[0]=='h'?u:X+u,t=='X'?'この日のX':t=='日記'?'この日の日記':t)}</p>`:''}${f?`<div class="shashin">${f.map(([s,a,c])=>`<figure><img src="../photos/${s}.jpg" alt="${a}" loading="lazy">${c?`<figcaption>${c}</figcaption>`:''}</figure>`).join('')}</div>`:''}</div></div>`).join('');
+$('nami').innerHTML=[[60,120],[150,300],[60,480],[620,110],[700,240],[560,330],[1440,420],[1450,1000],[1390,1260],[980,1180],[720,1210],[900,1360],[520,1290],[90,1160],[380,1130],[620,1420],[1180,1400],[60,1300],[440,1410]].map(([x,y])=>`<path d="M${x-30} ${y}q10 -14 20 0t20 0t20 0"/>`).join('');
+$('mono').innerHTML=tochi.map(([a,b,x,y])=>`<div class="tochi m" style="left:${x}px;top:${y}px">${a}<span>${b}</span></div>`).join('')+hito.map(h=>`<button type="button" class="hito" id="h-${h.id}" style="left:${h.x}px;top:${h.y}px" tabindex="-1"><svg viewBox="0 0 62 78"><path d="M12 76C10 58 16 47 31 46C47 47 53 58 50 76Z"/><circle cx="31" cy="25" r="20"/></svg><b>${h.na}</b></button>`).join('');
+// 出会った人は、この端末にだけ覚える
+let atta=[];try{atta=JSON.parse(localStorage.getItem('ff-atta')||'[]').filter(i=>hito.some(h=>h.id==i))}catch(e){}
+function kazoe(){$('kazu').textContent=$('stk').textContent=`${atta.length} / ${hito.length}`;
+ $('meibo').innerHTML=hito.map(h=>`<li><b>${h.p?`<a href="${h.p}">${h.na}</a>`:`<a href="${S+h.s}">${h.na}</a>`}</b><span class="small">${h.ba}</span><i class="${atta.includes(h.id)?'on':''}">${atta.includes(h.id)?'会った':'まだ'}</i></li>`).join('');
+ hito.forEach(h=>$('h-'+h.id).classList.toggle('atta',atta.includes(h.id)))}
+kazoe();
+const p={x:1040,y:800},keys=new Set();let goal=null,ima=null,z=1,mae=0,scrX=0,scrY=0;
+function hanasu(h){ima=h;hito.forEach(o=>$('h-'+o.id).classList.toggle('chikai',o==h));
+ if(!h){serifu.hidden=true;return}
+ if(!atta.includes(h.id)){atta.push(h.id);try{localStorage.setItem('ff-atta',JSON.stringify(atta))}catch(e){}kazoe()}
+ serifu.innerHTML=`<button class="x" type="button" aria-label="閉じる">×</button><p class="na">${h.na}　<span class="small">${h.ba}</span></p><p class="koto">${h.k}</p><p class="small">沼田謙二朗　${link(h.u,h.d)}</p>${h.p?`<a class="btn" href="${h.p}">${h.na}のページ</a>`:`<span class="small">ページはまだない。<a href="${S+h.s}">フィールドフォークで見る</a></span>`}`;
+ serifu.hidden=false;serifu.querySelector('.x').onclick=()=>{serifu.hidden=true;mado.focus({preventScroll:true})}}
+function kaku(){const w=mado.clientWidth,hh=mado.clientHeight;z=w<600?.74:.92;
+ const cl=(v,m,s)=>Math.min(0,Math.max(m-s*z,v));
+ scrX=cl(w/2-p.x*z,w,1500);scrY=Math.max(hh-1500*z,Math.min(200,hh*.68-p.y*z));
+ sekai.style.transform=`translate(${scrX}px,${scrY}px) scale(${z})`;ore.style.left=p.x+'px';ore.style.top=p.y+'px'}
+function koma(t){const dt=Math.min(.05,(t-mae)/1000);mae=t;
+ if(!$('v-map').hidden){let dx=keys.has('r')-keys.has('l'),dy=keys.has('d')-keys.has('u');
+ if(dx||dy)goal=null;else if(goal){dx=goal.x-p.x;dy=goal.y-p.y;if(Math.hypot(dx,dy)<6){goal=null;dx=dy=0}}
+ const n=Math.hypot(dx,dy);ore.classList.toggle('aruku',n>0);
+ if(n){const v=270*dt;p.x=Math.min(1460,Math.max(40,p.x+dx/n*v));p.y=Math.min(1470,Math.max(110,p.y+dy/n*v));
+  hito.forEach(h=>{const a=p.x-h.x,b=(p.y-h.y)*1.0,q=Math.hypot(a,b)||1;if(q<78){p.x=h.x+a/q*78;p.y=h.y+b/q*78}});let c=null,m=108;hito.forEach(h=>{const q=Math.hypot(h.x-p.x,h.y-p.y);if(q<m){m=q;c=h}});if(c!=ima)hanasu(c);kaku()}}
+ requestAnimationFrame(koma)}
+const K={ArrowUp:'u',ArrowDown:'d',ArrowLeft:'l',ArrowRight:'r',w:'u',s:'d',a:'l',d:'r'};
+mado.addEventListener('keydown',e=>{if(K[e.key]){keys.add(K[e.key]);e.preventDefault()}});
+addEventListener('keyup',e=>keys.delete(K[e.key]));addEventListener('blur',()=>keys.clear());
+document.querySelectorAll('#pad button').forEach(b=>{b.onpointerdown=e=>{e.stopPropagation();b.setPointerCapture(e.pointerId);keys.add(b.dataset.k)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.k);b.oncontextmenu=e=>e.preventDefault()});
+const saki=e=>{const r=mado.getBoundingClientRect();goal={x:Math.min(1460,Math.max(40,(e.clientX-r.left-scrX)/z)),y:Math.min(1470,Math.max(110,(e.clientY-r.top-scrY)/z))}};
+let osu=false;
+mado.addEventListener('pointerdown',e=>{if(e.target.closest('#serifu,#pad'))return;mado.focus({preventScroll:true});const b=e.target.closest('.hito');
+ if(b){const h=hito.find(o=>'h-'+o.id==b.id);goal={x:h.x+(p.x<h.x?-84:84),y:h.y+4};if(h==ima)hanasu(h);return}osu=true;saki(e)});
+mado.addEventListener('pointermove',e=>{if(osu)saki(e)});addEventListener('pointerup',()=>osu=false);addEventListener('pointercancel',()=>osu=false);
+$('stbtn').onclick=()=>$('status').showModal();$('stx').onclick=()=>$('status').close();
+$('status').onclick=e=>{if(e.target==$('status'))$('status').close()};
+function michi(){const i=location.hash=='#ippei';$('v-ippei').hidden=!i;$('v-map').hidden=i;keys.clear();scrollTo(0,0);if(!i)kaku()}
+addEventListener('hashchange',michi);new ResizeObserver(()=>{if(mado.clientWidth)kaku()}).observe(mado);michi();requestAnimationFrame(koma);
+}</script></body></html>
