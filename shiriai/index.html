@@ -29,13 +29,11 @@ h2{font-size:1.35rem;line-height:1.45;margin:0 0 .8rem}
 #mado{position:relative;height:min(calc(100vh - 170px),860px);height:min(calc(100svh - 170px),860px);min-height:460px;overflow:hidden;background:var(--umi);border-block:2px solid var(--ink);touch-action:none;user-select:none;-webkit-user-select:none}
 #sekai{position:absolute;left:0;top:0;width:1500px;height:1500px;transform-origin:0 0;will-change:transform}
 #sekai>svg{position:absolute;inset:0;overflow:visible;width:100%;height:100%}
-.tochi{position:absolute;transform:translate(-50%,-50%);font-weight:700;font-size:21px;line-height:1.35;white-space:nowrap;text-align:center;pointer-events:none}
-.tochi span{display:block;font-size:15px;font-weight:400;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
 .hito{position:absolute;width:104px;margin:-92px 0 0 -52px;padding:0;border:0;background:none;text-align:center;line-height:1.3}
 .hito svg{display:block;width:62px;height:78px;margin:0 auto}
 .hito path,.hito circle{fill:#fff;stroke:var(--ink);stroke-width:3.5;stroke-dasharray:7 6;stroke-linecap:round}
 .hito b{display:inline-block;padding:1px 7px;background:#fff;border:1.5px solid var(--ink);font-size:15px;white-space:nowrap}
-#mado{--moji:1}.hito b,.tochi{scale:var(--moji)}.hito b{transform-origin:50% 0}
+#mado{--moji:1}.hito b{scale:var(--moji);transform-origin:50% 0}
 .hito.atta path,.hito.atta circle{stroke-dasharray:none}
 .hito.chikai b{background:var(--shu);border-color:var(--shu);color:#fff}
 #ore{position:absolute;width:74px;margin:-102px 0 0 -37px;pointer-events:none;z-index:3}
@@ -49,7 +47,6 @@ h2{font-size:1.35rem;line-height:1.45;margin:0 0 .8rem}
 #pad button:active{background:var(--ink);color:#fff}
 #pad [data-k=u]{grid-area:1/2}#pad [data-k=l]{grid-area:2/1}#pad [data-k=r]{grid-area:2/3}#pad [data-k=d]{grid-area:3/2}
 @media(hover:hover) and (min-width:800px){#pad{display:none}}
-#mado.toi .tochi span{display:none}
 #tekito{position:absolute;left:70px;bottom:14px;margin:0;padding:1px 9px;background:rgba(255,255,255,.92);font-size:.86rem;z-index:4;pointer-events:none}
 #zoom{position:absolute;left:12px;bottom:12px;display:grid;gap:6px;z-index:5}
 #zoom button{width:46px;height:46px;border:1.5px solid var(--ink);background:rgba(255,255,255,.92);color:var(--ink);padding:0;font-size:22px;line-height:1;touch-action:manipulation}
@@ -104,14 +101,6 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 3rem}
         <path d="M-2000 640C-1700 560 -1500 700 -1240 690C-1000 680 -900 560 -660 590C-420 620 -240 730 -20 700C60 690 96 640 170 632C232 620 236 560 232 500C226 430 236 372 262 322C286 268 330 206 402 178C452 160 512 170 520 208C526 240 480 262 448 288C416 316 420 350 398 392C380 430 372 470 398 498C440 540 520 470 596 428C690 376 760 330 836 250C890 192 930 110 960 -260L960 -2000L1380 -2000L1380 -260C1372 90 1396 190 1380 300C1368 390 1330 470 1322 556C1314 640 1352 700 1424 752C1486 796 1424 860 1370 930C1340 1000 1330 1090 1290 1160C1262 1212 1200 1270 1150 1290C1112 1302 1092 1270 1100 1232C1108 1190 1086 1160 1062 1128C1040 1096 1062 1050 1084 1016C1098 992 1080 968 1050 964C1000 958 948 972 916 1004C884 1040 900 1090 880 1130C862 1160 830 1146 816 1112C798 1074 760 1060 706 1066C640 1072 610 1130 560 1150C520 1164 500 1120 480 1080C440 1010 340 1000 240 1016C150 1030 60 1010 -20 1030C-180 1070 -260 1150 -440 1130C-640 1108 -700 1010 -920 1030C-1160 1050 -1260 1190 -1500 1170C-1700 1150 -1800 1080 -2000 1100Z"/>
         <path d="M150 1392C176 1366 214 1370 236 1340C256 1310 292 1300 322 1270C340 1250 372 1238 384 1256C394 1276 366 1296 350 1318C334 1342 338 1366 312 1380C284 1394 262 1390 244 1412C224 1434 190 1450 166 1438C146 1428 138 1408 150 1392Z"/>
       </g>
-      <g fill="none" stroke="#1e1c19" stroke-width="4" stroke-dasharray="3 15" stroke-linecap="round">
-        <path d="M1200 1080C1190 980 1160 900 1080 840S960 700 800 640"/><path d="M800 640C640 620 560 590 470 540C400 500 330 440 380 300"/><path d="M700 640C600 690 520 730 440 745"/><path d="M1060 830C1120 780 1150 760 1200 750"/><path d="M1010 1000C820 1240 600 1330 390 1290"/>
-      </g>
-      <g fill="none" stroke="#1e1c19" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M468 118C474 84 492 64 508 62C528 66 534 92 540 120M452 124C490 116 520 128 562 120"/>
-        <path d="M640 742l34 -46l36 46M652 740v36h48v-36M560 806l40 -58l38 58"/>
-        <path d="M1258 1010h64v54h-64zM1258 1010l12 -20h42l10 20M1276 1064v-26h18v26"/>
-      </g>
     </svg>
     <div id="mono"></div>
     <div id="ore"><img src="../chara/1.svg" alt="沼田謙二朗"></div>
@@ -150,10 +139,10 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 3rem}
 const X='https://x.com/numata_kenjirou/status/',S='../#';
 const hito=[
  {id:'yagi',na:'八木さん',ba:'いろは書店',x:430,y:262,k:'あのポジティブさ、明るさ、おもしろさはすごい。「背中にシールついてますよ〜」って、お客さんが気軽に入ってこれる。',d:'2026年6月29日の日記',u:'https://numaken.hatenadiary.com/entry/2026/06/29/214032',s:'koshigaya'},
- {id:'ramen',na:'らぁめんさん',ba:'ごりごりハウス',x:700,y:575,k:'というわけで一人の男が立ち上がりました\nその名はらぁめん！',d:'2022年11月6日のX',u:X+'1589078160083423234',p:'#ramen'},
- {id:'taichi',na:'今西太一',ba:'今西太一祭',x:905,y:545,k:'この日の太一さんは殺気がすごかった。圧倒的ロック。',d:'2020年2月10日のX',u:X+'1226867368883654658',p:'#taichi'},
+ {id:'ramen',na:'らぁめんさん',ba:'ごりごりハウス',x:790,y:700,k:'というわけで一人の男が立ち上がりました\nその名はらぁめん！',d:'2022年11月6日のX',u:X+'1589078160083423234',p:'#ramen'},
+ {id:'taichi',na:'今西太一',ba:'今西太一祭',x:170,y:810,k:'この日の太一さんは殺気がすごかった。圧倒的ロック。',d:'2020年2月10日のX',u:X+'1226867368883654658',p:'#taichi'},
  {id:'ippei',na:'林イッペー',ba:'Rife on the Lock',x:930,y:790,k:'見ててあだ名が思い浮かんだ。「新松戸のボランチ」、これだ！',d:'2018年7月6日のX',u:X+'1014898868796907521',p:'#ippei'},
- {id:'yokota',na:'横田惟一郎',ba:'「グレーハウンド」',x:1240,y:725,k:'横田惟一郎きいていい気分になった。\n似姿感ある。\n一郎と二朗。\nしかし郎(朗)のちがいはコーヒーと麦茶くらいちがう。',d:'2018年6月30日のX',u:X+'1012740561223147520',p:'#yokota'},
+ {id:'yokota',na:'横田惟一郎',ba:'「グレーハウンド」',x:745,y:985,k:'横田惟一郎きいていい気分になった。\n似姿感ある。\n一郎と二朗。\nしかし郎(朗)のちがいはコーヒーと麦茶くらいちがう。',d:'2018年6月30日のX',u:X+'1012740561223147520',p:'#yokota'},
  {id:'daigo',na:'ダイゴ',ba:'SUNLIT BURGER',x:1235,y:900,k:'ずっとお世話になってたダイゴ氏が独立し、はじめたお店で、やっぱりはじまった音楽イベント。',d:'2024年9月3日のX',u:X+'1830860979468706107',p:'#daigo'},
  {id:'someya',na:'染谷芽依',ba:'真昼のタイマン',x:790,y:870,k:'彼女の歌はそのまま彼女の物語。それを聞く、それは彼女に出会うこと。',d:'2018年8月20日のX',u:X+'1031470952888946688',p:'#someya'},
  {id:'tate',na:'タテタカコ',ba:'観て黄門',x:410,y:800,k:'「タテさんを初めて観たのはいつだろう」と調べたら2006年1月17日の千葉ANGAだった。',d:'2023年1月9日のX',u:X+'1612225735464472576',p:'#tate'},
@@ -164,7 +153,6 @@ const hito=[
  {id:'shuji',na:'シュウジゲンノウズ',ba:'歌の千羽鶴',x:1388,y:836,k:'心にまっすぐ歌がくる。',d:'2026年4月30日のX',u:X+'2049854888683921536',p:'#shuji'},
  {id:'saito',na:'サイトウヒロシ',ba:'千葉LOOK 店長',x:1228,y:1142,k:'瘋癲野朗を抜けるとき、「ちゃんと終わるのって大事だよ」みたいなことを、サイトウさんから言われていて、胸にあった。',d:'2026年11月30日の日記',u:'https://numaken.hatenadiary.com/entry/2026/11/30/094432',p:'#saito'},
  {id:'dassy',na:'ダッシー',ba:'ちばアートフェス',x:1130,y:1235,k:'仕掛け人ダッシーは元々ドラマーで、対バンして知り合った仲だけど、こういうフェスをつくれるのはすごいな。',d:'2020年10月17日のX',u:X+'1317430842990493696',p:'#dassy'}];
-const tochi=[['能登','珠洲',300,420],['長野','',300,745],['津田沼','',1126,980],['銚子','',1378,877],['越谷','ごりごりハウス',800,700],['新松戸','FIREBIRD',846,824],['船橋','',944,880],['山梨','',512,968],['五香','リンネ',1120,690],['八柱','SUNLIT BURGER',1270,955],['千葉','ANGA',1155,1040],['沖縄','2019年2月',250,1475]];
 // 一人ずつのページ。[日付, 場所, 言葉, 出典, XのIDかURL, [[写真, 説明, 下の字]]]
 const pages={
  ippei:{lead:'Rife on the Lockは、同い年の林イッペーくんがやってたバンド。',img:['koshigaya-2022-10-24-gonin','「新太一祭」と墨で書いた紙の前で、出演者の五人','2022年10月24日　新太一祭　ごりごりハウス'],nen:[
@@ -303,7 +291,7 @@ function kaku1(i){const g=pages[i],[f,a,c]=g.img;
  $('hito-naka').innerHTML=`<div class="hyo"><div><h1${na(i).length>7?' style="font-size:clamp(1.8rem,7vw,2.5rem)"':''}>${na(i)}</h1><p class="koto">${g.lead}</p></div><figure style="margin:0"><img src="../photos/${f}.jpg" alt="${a}"><figcaption class="small">${c}</figcaption></figure></div>${g.nen.map(gyo).join('')}${g.tail||''}`;
  $('hoka').innerHTML=hito.filter(h=>h.p&&h.id!=i).map(h=>`<a href="${h.p}">${h.na}</a>`).join('')}
 $('nami').innerHTML=[[60,120],[150,300],[60,480],[620,110],[700,240],[560,330],[1440,420],[1450,1000],[1390,1260],[980,1180],[720,1210],[900,1360],[520,1290],[90,1160],[380,1130],[620,1420],[1180,1400],[60,1300],[440,1410]].map(([x,y])=>`<path d="M${x-30} ${y}q10 -14 20 0t20 0t20 0"/>`).join('');
-$('mono').innerHTML=tochi.map(([a,b,x,y])=>`<div class="tochi m" style="left:${x}px;top:${y}px">${a}<span>${b}</span></div>`).join('')+hito.map(h=>`<button type="button" class="hito" id="h-${h.id}" style="left:${h.x}px;top:${h.y}px" tabindex="-1"><svg viewBox="0 0 62 78"><path d="M12 76C10 58 16 47 31 46C47 47 53 58 50 76Z"/><circle cx="31" cy="25" r="20"/></svg><b>${h.na}</b></button>`).join('');
+$('mono').innerHTML=hito.map(h=>`<button type="button" class="hito" id="h-${h.id}" style="left:${h.x}px;top:${h.y}px" tabindex="-1"><svg viewBox="0 0 62 78"><path d="M12 76C10 58 16 47 31 46C47 47 53 58 50 76Z"/><circle cx="31" cy="25" r="20"/></svg><b>${h.na}</b></button>`).join('');
 // 出会った人は、この端末にだけ覚える
 let atta=[];try{atta=JSON.parse(localStorage.getItem('ff-atta')||'[]').filter(i=>hito.some(h=>h.id==i))}catch(e){}
 function kazoe(){$('kazu').textContent=$('stk').textContent=`${atta.length} / ${hito.length}`;
@@ -318,7 +306,7 @@ function hanasu(h){ima=h;hito.forEach(o=>$('h-'+o.id).classList.toggle('chikai',
  serifu.hidden=false;serifu.querySelector('.x').onclick=()=>{serifu.hidden=true;mado.focus({preventScroll:true})}}
 const ZM=1.4;let ZS=.46,zz=0;const zoom=k=>{zz=Math.min(ZM,Math.max(ZS,z*k));kaku()};
 function kaku(){const w=mado.clientWidth,hh=mado.clientHeight;ZS=Math.min(.46,Math.max(.4,hh/1500));z=zz=Math.min(ZM,Math.max(ZS,zz||(w<600?.66:.82)));
- const cl=(v,m,s)=>s*z<=m?(m-s*z)/2:Math.min(0,Math.max(m-s*z,v));mado.style.setProperty('--moji',Math.min(1.2,Math.max(1,.66/z)));mado.classList.toggle('toi',z<.6);$('zin').disabled=z>=ZM;$('zout').disabled=z<=ZS;
+ const cl=(v,m,s)=>s*z<=m?(m-s*z)/2:Math.min(0,Math.max(m-s*z,v));mado.style.setProperty('--moji',Math.min(1.2,Math.max(1,.66/z)));$('zin').disabled=z>=ZM;$('zout').disabled=z<=ZS;
  scrX=cl(w/2-p.x*z,w,1500);scrY=1500*z<=hh?(hh-1500*z)/2:Math.max(hh-1500*z,Math.min(200,hh*.68-p.y*z));
  sekai.style.transform=`translate(${scrX}px,${scrY}px) scale(${z})`;ore.style.left=p.x+'px';ore.style.top=p.y+'px'}
 function koma(t){const dt=Math.min(.05,(t-mae)/1000);mae=t;
