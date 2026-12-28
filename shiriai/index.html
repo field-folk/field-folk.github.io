@@ -66,8 +66,7 @@ dialog::backdrop{background:rgba(30,28,25,.55)}
 .st td:first-child{width:6.5em;font-weight:700}.st td:last-child{text-align:right;font-weight:700;white-space:nowrap}
 /* 一覧 */
 .sec{padding:2rem 0}
-.kan{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2.2rem}
-.kan blockquote,.ev blockquote{margin:0}
+blockquote{margin:0}
 .koto{font-weight:700;font-size:1.12rem;line-height:1.85}
 .meibo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:2.2rem}
 .meibo li{display:flex;align-items:baseline;gap:.8rem;border-top:1px solid var(--line);padding:.6rem 0}
@@ -113,10 +112,8 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 3rem}
 <div class="w">
   <p class="small" style="margin:.6rem 0 0">矢印キーか、行きたいところを押すと歩く。人に近づくと、沼田がその人について書いた言葉が出る。＋と−で、地図の大きさを変える。</p>
   <section class="sec"><h2>出会った人　<span id="kazu"></span></h2><ul class="meibo" id="meibo"></ul></section>
-  <section class="sec" style="border-top:1px solid var(--ink)">    <div class="kan">
-      <div><blockquote class="koto">ビートルズのホームページ、ファンページを作るときにビートルズに許可取んないでしょ。勝手に作るし、勝手に写真も使いますよね。<br>（略）沼田謙二朗を勝手に写真使ってもらって構わないんですよね。それを許すのが文化です。</blockquote><p class="small">2026年12月29日の話から</p></div>
-      <div><blockquote class="koto">ライブハウスの仲間を、批評したりしたかった。（略）いろんなみんなが、固有の価値をもってます。</blockquote><p class="small"><a href="https://numaken.hatenadiary.com/entry/2026/06/14/083115" target="_blank" rel="noopener">2026年6月14日の日記</a>から</p></div>
-    </div>
+  <section class="sec" style="border-top:1px solid var(--ink)">
+    <blockquote class="koto">ライブハウスの仲間を、批評したりしたかった。（略）いろんなみんなが、固有の価値をもってます。</blockquote><p class="small"><a href="https://numaken.hatenadiary.com/entry/2026/06/14/083115" target="_blank" rel="noopener">2026年6月14日の日記</a>から</p>
     <p>直してほしいところ、消してほしいところがあれば、すぐに直します。<a href="https://x.com/numata_kenjirou" target="_blank" rel="noopener">X</a>か<a href="https://www.instagram.com/numata_kenjirou/" target="_blank" rel="noopener">Instagram</a>のDMで。</p>
   </section>
 </div>
