@@ -26,7 +26,7 @@ h2{font-size:1.35rem;line-height:1.45;margin:0 0 .8rem}
 
 .atama{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
 /* マップ */
-#mado{position:relative;height:min(68vh,620px);min-height:430px;overflow:hidden;background:var(--umi);border-block:2px solid var(--ink);touch-action:none;user-select:none;-webkit-user-select:none}
+#mado{position:relative;height:min(calc(100vh - 170px),860px);height:min(calc(100svh - 170px),860px);min-height:460px;overflow:hidden;background:var(--umi);border-block:2px solid var(--ink);touch-action:none;user-select:none;-webkit-user-select:none}
 #sekai{position:absolute;left:0;top:0;width:1500px;height:1500px;transform-origin:0 0;will-change:transform}
 #sekai>svg{position:absolute;inset:0;overflow:visible;width:100%;height:100%}
 .tochi{position:absolute;transform:translate(-50%,-50%);font-weight:700;font-size:21px;line-height:1.35;white-space:nowrap;text-align:center;pointer-events:none}
@@ -35,6 +35,7 @@ h2{font-size:1.35rem;line-height:1.45;margin:0 0 .8rem}
 .hito svg{display:block;width:62px;height:78px;margin:0 auto}
 .hito path,.hito circle{fill:#fff;stroke:var(--ink);stroke-width:3.5;stroke-dasharray:7 6;stroke-linecap:round}
 .hito b{display:inline-block;padding:1px 7px;background:#fff;border:1.5px solid var(--ink);font-size:15px;white-space:nowrap}
+#mado{--moji:1}.hito b,.tochi{scale:var(--moji)}.hito b{transform-origin:50% 0}
 .hito.atta path,.hito.atta circle{stroke-dasharray:none}
 .hito.chikai b{background:var(--shu);border-color:var(--shu);color:#fff}
 #ore{position:absolute;width:74px;margin:-102px 0 0 -37px;pointer-events:none;z-index:3}
@@ -48,6 +49,11 @@ h2{font-size:1.35rem;line-height:1.45;margin:0 0 .8rem}
 #pad button:active{background:var(--ink);color:#fff}
 #pad [data-k=u]{grid-area:1/2}#pad [data-k=l]{grid-area:2/1}#pad [data-k=r]{grid-area:2/3}#pad [data-k=d]{grid-area:3/2}
 @media(hover:hover) and (min-width:800px){#pad{display:none}}
+#mado.toi .tochi span{display:none}
+#tekito{position:absolute;left:70px;bottom:14px;margin:0;padding:1px 9px;background:rgba(255,255,255,.92);font-size:.86rem;z-index:4;pointer-events:none}
+#zoom{position:absolute;left:12px;bottom:12px;display:grid;gap:6px;z-index:5}
+#zoom button{width:46px;height:46px;border:1.5px solid var(--ink);background:rgba(255,255,255,.92);color:var(--ink);padding:0;font-size:22px;line-height:1;touch-action:manipulation}
+#zoom button:active{background:var(--ink);color:#fff}#zoom button:disabled{opacity:.4}
 #serifu{position:absolute;left:12px;right:12px;top:12px;max-width:640px;margin:0 auto;padding:.8rem 1rem .9rem;background:#fff;border:2.5px solid var(--ink);outline:2px solid #fff;z-index:6;user-select:text;-webkit-user-select:text;touch-action:auto}
 #serifu .na{font-weight:700;margin:0;padding-right:2.4rem;line-height:1.5}
 #serifu .koto{margin:.25rem 0 .35rem;font-size:1.04rem;font-weight:500;line-height:1.75;white-space:pre-line}
@@ -95,7 +101,7 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 3rem}
     <svg viewBox="0 0 1500 1500" aria-hidden="true">
       <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" id="nami"></g>
       <g fill="#fff" stroke="#1e1c19" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-        <path d="M-20 700C60 690 96 640 170 632C232 620 236 560 232 500C226 430 236 372 262 322C286 268 330 206 402 178C452 160 512 170 520 208C526 240 480 262 448 288C416 316 420 350 398 392C380 430 372 470 398 498C440 540 520 470 596 428C690 376 760 330 836 250C890 192 930 110 960 -260L1380 -260C1372 90 1396 190 1380 300C1368 390 1330 470 1322 556C1314 640 1352 700 1424 752C1486 796 1424 860 1370 930C1340 1000 1330 1090 1290 1160C1262 1212 1200 1270 1150 1290C1112 1302 1092 1270 1100 1232C1108 1190 1086 1160 1062 1128C1040 1096 1062 1050 1084 1016C1098 992 1080 968 1050 964C1000 958 948 972 916 1004C884 1040 900 1090 880 1130C862 1160 830 1146 816 1112C798 1074 760 1060 706 1066C640 1072 610 1130 560 1150C520 1164 500 1120 480 1080C440 1010 340 1000 240 1016C150 1030 60 1010 -20 1030Z"/>
+        <path d="M-2000 640C-1700 560 -1500 700 -1240 690C-1000 680 -900 560 -660 590C-420 620 -240 730 -20 700C60 690 96 640 170 632C232 620 236 560 232 500C226 430 236 372 262 322C286 268 330 206 402 178C452 160 512 170 520 208C526 240 480 262 448 288C416 316 420 350 398 392C380 430 372 470 398 498C440 540 520 470 596 428C690 376 760 330 836 250C890 192 930 110 960 -260L960 -2000L1380 -2000L1380 -260C1372 90 1396 190 1380 300C1368 390 1330 470 1322 556C1314 640 1352 700 1424 752C1486 796 1424 860 1370 930C1340 1000 1330 1090 1290 1160C1262 1212 1200 1270 1150 1290C1112 1302 1092 1270 1100 1232C1108 1190 1086 1160 1062 1128C1040 1096 1062 1050 1084 1016C1098 992 1080 968 1050 964C1000 958 948 972 916 1004C884 1040 900 1090 880 1130C862 1160 830 1146 816 1112C798 1074 760 1060 706 1066C640 1072 610 1130 560 1150C520 1164 500 1120 480 1080C440 1010 340 1000 240 1016C150 1030 60 1010 -20 1030C-180 1070 -260 1150 -440 1130C-640 1108 -700 1010 -920 1030C-1160 1050 -1260 1190 -1500 1170C-1700 1150 -1800 1080 -2000 1100Z"/>
         <path d="M150 1392C176 1366 214 1370 236 1340C256 1310 292 1300 322 1270C340 1250 372 1238 384 1256C394 1276 366 1296 350 1318C334 1342 338 1366 312 1380C284 1394 262 1390 244 1412C224 1434 190 1450 166 1438C146 1428 138 1408 150 1392Z"/>
       </g>
       <g fill="none" stroke="#1e1c19" stroke-width="4" stroke-dasharray="3 15" stroke-linecap="round">
@@ -111,10 +117,12 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 3rem}
     <div id="ore"><img src="../chara/1.svg" alt="沼田謙二朗"></div>
   </div>
   <div id="serifu" hidden aria-live="polite"></div>
+  <p id="tekito">場所は適当だよ。</p>
+  <div id="zoom"><button type="button" id="zin" aria-label="地図を大きくする">＋</button><button type="button" id="zout" aria-label="地図を小さくする">−</button></div>
   <div id="pad" aria-label="歩く"><button type="button" data-k="u" aria-label="上へ">▲</button><button type="button" data-k="l" aria-label="左へ">◀</button><button type="button" data-k="r" aria-label="右へ">▶</button><button type="button" data-k="d" aria-label="下へ">▼</button></div>
 </div>
 <div class="w">
-  <p class="small" style="margin:.6rem 0 0">矢印キーか、行きたいところを押すと歩く。人に近づくと、沼田がその人について書いた言葉が出る。</p>
+  <p class="small" style="margin:.6rem 0 0">矢印キーか、行きたいところを押すと歩く。人に近づくと、沼田がその人について書いた言葉が出る。＋と−で、地図の大きさを変える。</p>
   <section class="sec"><h2>出会った人　<span id="kazu"></span></h2><ul class="meibo" id="meibo"></ul></section>
   <section class="sec" style="border-top:1px solid var(--ink)">    <div class="kan">
       <div><blockquote class="koto">ビートルズのホームページ、ファンページを作るときにビートルズに許可取んないでしょ。勝手に作るし、勝手に写真も使いますよね。<br>（略）沼田謙二朗を勝手に写真使ってもらって構わないんですよね。それを許すのが文化です。</blockquote><p class="small">2026年12月29日の話から</p></div>
@@ -308,9 +316,10 @@ function hanasu(h){ima=h;hito.forEach(o=>$('h-'+o.id).classList.toggle('chikai',
  if(!atta.includes(h.id)){atta.push(h.id);try{localStorage.setItem('ff-atta',JSON.stringify(atta))}catch(e){}kazoe()}
  serifu.innerHTML=`<button class="x" type="button" aria-label="閉じる">×</button><p class="na">${h.na}　<span class="small">${h.ba}</span></p><p class="koto">${h.k}</p><p class="small">沼田謙二朗　${link(h.u,h.d)}</p>${h.p?`<a class="btn" href="${h.p}">${h.na}のページ</a>`:`<span class="small">ページはまだない。<a href="${S+h.s}">フィールドフォークで見る</a></span>`}`;
  serifu.hidden=false;serifu.querySelector('.x').onclick=()=>{serifu.hidden=true;mado.focus({preventScroll:true})}}
-function kaku(){const w=mado.clientWidth,hh=mado.clientHeight;z=w<600?.74:.92;
- const cl=(v,m,s)=>Math.min(0,Math.max(m-s*z,v));
- scrX=cl(w/2-p.x*z,w,1500);scrY=Math.max(hh-1500*z,Math.min(200,hh*.68-p.y*z));
+const ZM=1.4;let ZS=.46,zz=0;const zoom=k=>{zz=Math.min(ZM,Math.max(ZS,z*k));kaku()};
+function kaku(){const w=mado.clientWidth,hh=mado.clientHeight;ZS=Math.min(.46,Math.max(.4,hh/1500));z=zz=Math.min(ZM,Math.max(ZS,zz||(w<600?.66:.82)));
+ const cl=(v,m,s)=>s*z<=m?(m-s*z)/2:Math.min(0,Math.max(m-s*z,v));mado.style.setProperty('--moji',Math.min(1.2,Math.max(1,.66/z)));mado.classList.toggle('toi',z<.6);$('zin').disabled=z>=ZM;$('zout').disabled=z<=ZS;
+ scrX=cl(w/2-p.x*z,w,1500);scrY=1500*z<=hh?(hh-1500*z)/2:Math.max(hh-1500*z,Math.min(200,hh*.68-p.y*z));
  sekai.style.transform=`translate(${scrX}px,${scrY}px) scale(${z})`;ore.style.left=p.x+'px';ore.style.top=p.y+'px'}
 function koma(t){const dt=Math.min(.05,(t-mae)/1000);mae=t;
  if(!$('v-map').hidden){let dx=keys.has('r')-keys.has('l'),dy=keys.has('d')-keys.has('u');
@@ -324,10 +333,13 @@ mado.addEventListener('keydown',e=>{if(K[e.key]){keys.add(K[e.key]);e.preventDef
 addEventListener('keyup',e=>keys.delete(K[e.key]));addEventListener('blur',()=>keys.clear());
 document.querySelectorAll('#pad button').forEach(b=>{b.onpointerdown=e=>{e.stopPropagation();b.setPointerCapture(e.pointerId);keys.add(b.dataset.k)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.k);b.oncontextmenu=e=>e.preventDefault()});
 const saki=e=>{const r=mado.getBoundingClientRect();goal={x:Math.min(1460,Math.max(40,(e.clientX-r.left-scrX)/z)),y:Math.min(1470,Math.max(110,(e.clientY-r.top-scrY)/z))}};
-let osu=false;
-mado.addEventListener('pointerdown',e=>{if(e.target.closest('#serifu,#pad'))return;mado.focus({preventScroll:true});const b=e.target.closest('.hito');
+let osu=false;const yubi=new Map();let haba=0;const hiroi=()=>{const [a,b]=[...yubi.values()];return Math.hypot(a[0]-b[0],a[1]-b[1])||1};
+$('zin').onclick=()=>zoom(1.25);$('zout').onclick=()=>zoom(.8);
+mado.addEventListener('wheel',e=>{if(e.ctrlKey){e.preventDefault();zoom(Math.exp(-e.deltaY*.01))}},{passive:false});
+mado.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)return;if(e.key=='+'||e.key==';'||e.key=='=')zoom(1.25);else if(e.key=='-')zoom(.8)});
+mado.addEventListener('pointerdown',e=>{if(e.target.closest('#serifu,#pad,#zoom'))return;mado.focus({preventScroll:true});yubi.set(e.pointerId,[e.clientX,e.clientY]);if(yubi.size==2){osu=false;goal=null;haba=hiroi();return}const b=e.target.closest('.hito');
  if(b){const h=hito.find(o=>'h-'+o.id==b.id);goal={x:h.x,y:h.y+4,h};if(h==ima)hanasu(h);return}osu=true;saki(e)});
-mado.addEventListener('pointermove',e=>{if(osu)saki(e)});addEventListener('pointerup',()=>osu=false);addEventListener('pointercancel',()=>osu=false);
+mado.addEventListener('pointermove',e=>{if(yubi.has(e.pointerId))yubi.set(e.pointerId,[e.clientX,e.clientY]);if(yubi.size==2){const n=hiroi();zoom(n/haba);haba=n}else if(osu)saki(e)});['pointerup','pointercancel'].forEach(t=>addEventListener(t,e=>{osu=false;yubi.delete(e.pointerId)}));
 $('stbtn').onclick=()=>$('status').showModal();$('stx').onclick=()=>$('status').close();
 $('status').onclick=e=>{if(e.target==$('status'))$('status').close()};
 function michi(){const k=location.hash.slice(1),i=Object.hasOwn(pages,k);if(i)kaku1(k);document.title=(i?na(k):'知り合い')+' - フィールドフォーク';$('v-hito').hidden=!i;$('v-map').hidden=i;keys.clear();scrollTo(0,0);if(!i)kaku()}
