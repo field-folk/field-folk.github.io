@@ -149,10 +149,12 @@ const hito=[
  {id:'daigo',na:'ダイゴ',ba:'八柱　SUNLIT BURGER',x:1235,y:900,k:'ずっとお世話になってたダイゴ氏が独立し、はじめたお店で、やっぱりはじまった音楽イベント。',d:'2024年9月3日のX',u:X+'1830860979468706107',p:'#daigo'},
  {id:'someya',na:'染谷芽依',ba:'新松戸FIREBIRD',x:790,y:870,k:'彼女の歌はそのまま彼女の物語。それを聞く、それは彼女に出会うこと。',d:'2018年8月20日のX',u:X+'1031470952888946688',p:'#someya'},
  {id:'tate',na:'タテタカコ',ba:'長野',x:410,y:800,k:'「タテさんを初めて観たのはいつだろう」と調べたら2006年1月17日の千葉ANGAだった。',d:'2023年1月9日のX',u:X+'1612225735464472576',p:'#tate'},
+ {id:'yoshio',na:'YOSHIO',ba:'船橋',x:1003,y:928,k:'いつものYOSHIO\nけど 毎日新しい YOSHIO\n今日のYOSHIOは\n昨日のYOSHIOとも\n明日のYOSHIOともちがう',d:'2022年4月13日のX',u:X+'1514140318127456258',p:'#yoshio'},
+ {id:'aro',na:'aro',ba:'山梨',x:590,y:950,k:'aroちゃんは風に語りかけるような\nご馳走なライブでした',d:'2025年3月24日のX',u:X+'1904106083716874243',p:'#aro'},
  {id:'furuki',na:'古木衆',ba:'津田沼',x:1118,y:945,k:'自分以外の千葉のアーティストを自分の言葉で紹介する。\n「自己紹介」じゃなくて「他己紹介」',d:'2018年5月24日のX',u:X+'999657109166866433',p:'#furuki'},
  {id:'shuji',na:'シュウジゲンノウズ',ba:'銚子',x:1388,y:836,k:'心にまっすぐ歌がくる。',d:'2026年4月30日のX',u:X+'2049854888683921536',p:'#shuji'},
  {id:'dassy',na:'ダッシー',ba:'ちばアートフェス',x:1130,y:1235,k:'仕掛け人ダッシーは元々ドラマーで、対バンして知り合った仲だけど、こういうフェスをつくれるのはすごいな。',d:'2020年10月17日のX',u:X+'1317430842990493696',p:'#dassy'}];
-const tochi=[['能登','珠洲',300,420],['長野','',300,745],['津田沼','',1126,980],['銚子','',1378,877],['越谷','ごりごりハウス',800,700],['新松戸','FIREBIRD',985,890],['五香','リンネ',1120,690],['八柱','SUNLIT BURGER',1270,955],['千葉','ANGA',1210,1035],['沖縄','2019年2月',250,1475]];
+const tochi=[['能登','珠洲',300,420],['長野','',300,745],['津田沼','',1126,980],['銚子','',1378,877],['越谷','ごりごりハウス',800,700],['新松戸','FIREBIRD',872,872],['船橋','',934,944],['山梨','',512,968],['五香','リンネ',1120,690],['八柱','SUNLIT BURGER',1270,955],['千葉','ANGA',1210,1035],['沖縄','2019年2月',250,1475]];
 // 一人ずつのページ。[日付, 場所, 言葉, 出典, XのIDかURL, [[写真, 説明, 下の字]]]
 const pages={
  ippei:{lead:'Rife on the Lockは、同い年の林イッペーくんがやってたバンド。',img:['koshigaya-2022-10-24-gonin','「新太一祭」と墨で書いた紙の前で、出演者の五人','2022年10月24日　新太一祭　ごりごりハウス'],nen:[
@@ -243,7 +245,26 @@ const pages={
  ["2026年4月","歌の千羽鶴　第14回　ごりごりハウス","心にまっすぐ歌がくる。「俺の直感がそういってんだ」「あいつを守れ」　おれは誰か守っているかな……って考えさせられた。","4月30日のX","2049854888683921536"],
  ["2026年6月8日","歌の千羽鶴　第16回　ごりごりハウス","急遽駆けつけてくれた。侠気。図太いギターと声。シュウジさんはいつもMCでの言葉がすごい。言霊になる。「こういうイベントに出てるやつほど売れなくちゃだめだ」「やっぱり最後は魂」と。最後の津軽三味線みたいなギター、すごかった。","6月12日のX","2065165246944485525"],
  ["2026年9月","渋谷La.mama　ワンマン","観てきました\n「約束」はつよい\n魂のステージでした","9月20日のX","2101561208445042948"],
- ["2026年11月23日","歌の千羽鶴　第21回　ごりごりハウス","シュウジさんのライブを見ると、いつも、覚悟を感じる。背負ったものを感じる。\nシュウジさんは真っ直ぐ語る。この日だけのお話よかった。小細工なし。自分の言葉で、体験で。心があって眼がある。だから響く。いつもそれを、見上げて聞く。","11月25日のX","2125589405364793626"]]}};
+ ["2026年11月23日","歌の千羽鶴　第21回　ごりごりハウス","シュウジさんのライブを見ると、いつも、覚悟を感じる。背負ったものを感じる。\nシュウジさんは真っ直ぐ語る。この日だけのお話よかった。小細工なし。自分の言葉で、体験で。心があって眼がある。だから響く。いつもそれを、見上げて聞く。","11月25日のX","2125589405364793626"]]},
+ yoshio:{lead:"今日もYOSHIO",img:["koshigaya-2022-10-24-gonin", "「新太一祭」と墨で書いた紙の前で、出演者の五人", "2022年10月24日　新太一祭　ごりごりハウス"],nen:[
+ ["2018年5月6日","新松戸FIREBIRD","ケーナを自己解説するYOSHIOさま\nそして自虐へ","X","993021749674442753"],
+ ["2018年6月16日","YOSHIO祭　新松戸FIREBIRD","長丁場のなか濃ゆすぎる面々がそれぞれ #YOSHIOで遊ぶ を実践し、渦を巻くように熱気を帯びながら最終的に #YOSHIOが酸欠 になりました。\n本当にYOSHIOさんの許容力はすごい。","X","1007990309089755136"],
+ ["2020年9月26日","YOSHIO with Radical Andes Connection","おじさんうたったった。\nそしてYOSHIO with Radical Andes Connection なう！","X","1309812039951376385"],
+ ["2021年12月31日","大晦日　新松戸FIREBIRD","YOSHIO愛を貫いてきた私がこの構図のなかで何をしたらいいのか、今からビビってます！","12月22日のX","1473639031695380483"],
+ ["2022年1月2日","","マンマークでべったり貼り付きすぎました……次回はゾーンプレス程度の圧で向かい合いたいと思います！","X","1477384406533033984"],
+ ["2022年1月12日","YOSHIOと遊ぼうフェスティバル　新松戸FIREBIRD","YOSHIOさんが堪能できる日、YOSHIO軍団の一員として、YOSHIOさんを守るためだけにライブしてきます！！","1月11日のX","1480867895274274818"],
+ ["2022年4月13日","新松戸FIREBIRD","今日もYOSHIO\n今春もYOSHIO\nいつものYOSHIO\nけど 毎日新しい YOSHIO\n今日のYOSHIOは\n昨日のYOSHIOとも\n明日のYOSHIOともちがう\n今日だけのYOSHIOに会えるのは\n新松戸FIREBIRD！\n会って会って\n会いまくって\nYOSHIOを貯めていきます！！","X","1514140318127456258"],
+ ["2022年10月24日","新太一祭　ごりごりハウス","越谷ごりごりでは初対バンのYOSHIOさんもいっしょ","X","1584449614425387008",[["koshigaya-2022-10-24-kanban", "ごりごりハウスの手書きの看板。新太一祭。出演者の最後にYOSHIO", ""]]],
+ ["2024年4月21日","ホール公演","ホールでYOSHIOさんに\nやらかします！！！！","2023年12月20日のX","1737464233410129931"]]},
+ aro:{lead:"aroの日だ。同い年の彼女のアロワナフェスの最終日。",img:["anga-2026-10-13", "赤い立て看板。10月13日、Acoustic ANGA。オオツカミズキ、吉尾ケンタロー、mitoriz、aro、沼田謙二朗", "2026年10月13日　Acoustic ANGA　千葉ANGA"],nen:[
+ ["2022年12月15日","千葉ANGA","aroさんに誘っていただきました\nとても濃ゆい日","12月14日のX","1603000671296696320"],
+ ["2023年11月13日","K’SDREAMERS 28th anniversary","明日もアツいナイト！！","11月12日のX","1723678116479144359"],
+ ["2025年3月22日","福島県　郡山PEAKACTION","明日からaroちゃんと東北方面いくだす\n（略）\nまたいけてうれしい郡山\nはじめての米沢\nめちゃたのしみ！","3月21日のX","1903076723417362748"],
+ ["2025年3月23日","山形県　米沢LIVE-ARB","ゴロウさんは心を突き刺すように\n海谷さんは大地を踏みしめるように\naroちゃんは風に語りかけるような\nご馳走なライブでした\nおれもハッスル\n楽しかった！aroちゃん2日間ありがとう！！","3月24日のX","1904106083716874243"],
+ ["2025年7月14日","第7回　歌の千羽鶴　ごりごりハウス","aro と 鼻ホームランの森から山下健太さんをお迎えしてやります！\n第七回目ラッキーセブンだ盛り上がっていくぞ！！！！！！！","6月10日のX","1932114097841344681"],
+ ["2026年9月6日","アロワナフェス2026 千秋楽　ごりごりハウス","TAXIさんもgn8mykittenさんも日比谷カタンさんもaroも\nグレートすぎた！！！\nブルースでまっすぐで変態で社会で生活で歌で詩だった\nお客さんもすごかった\n大雨のさなか　愛だったね\n主催・aro\nグレート企画者だった\nひえー　尊敬","9月8日のX","2097038440168927376"],
+ ["2026年9月7日","つぎの日","aroのアロワナフェスめっちゃおもしろかった！\nそしてまた今日、ふたたびごりごりへ（笑）。","日記","https://numaken.hatenadiary.com/entry/2026/09/07/185233"],
+ ["2026年10月13日","Acoustic ANGA　千葉ANGA","昨日の千葉ANGAはおもろかった。自然。波動。","10月14日の日記","https://numaken.hatenadiary.com/entry/2026/10/15/021514"]]}};
 const $=i=>document.getElementById(i),mado=$('mado'),sekai=$('sekai'),ore=$('ore'),serifu=$('serifu');
 const link=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 const gyo=([d,w,k,t,u,f])=>`<div class="ev"><h3>${d}<span>${w}</span></h3><div>${k?`<blockquote class="koto">${k}</blockquote><p class="small">${link(u[0]=='h'?u:X+u,t=='X'?'この日のX':t=='日記'?'この日の日記':t)}</p>`:''}${f?`<div class="shashin">${f.map(([s,a,c])=>`<figure><img src="../photos/${s}.jpg" alt="${a}" loading="lazy">${c?`<figcaption>${c}</figcaption>`:''}</figure>`).join('')}</div>`:''}</div></div>`;
@@ -271,10 +292,10 @@ function kaku(){const w=mado.clientWidth,hh=mado.clientHeight;z=w<600?.74:.92;
  sekai.style.transform=`translate(${scrX}px,${scrY}px) scale(${z})`;ore.style.left=p.x+'px';ore.style.top=p.y+'px'}
 function koma(t){const dt=Math.min(.05,(t-mae)/1000);mae=t;
  if(!$('v-map').hidden){let dx=keys.has('r')-keys.has('l'),dy=keys.has('d')-keys.has('u');
- if(dx||dy)goal=null;else if(goal){dx=goal.x-p.x;dy=goal.y-p.y;if(Math.hypot(dx,dy)<6){goal=null;dx=dy=0}}
+ if(dx||dy)goal=null;else if(goal){dx=goal.x-p.x;dy=goal.y-p.y;if(Math.hypot(dx,dy)<(goal.h?86:6)){if(goal.h&&goal.h!=ima)hanasu(goal.h);goal=null;dx=dy=0}}
  const n=Math.hypot(dx,dy);ore.classList.toggle('aruku',n>0);
  if(n){const v=270*dt;p.x=Math.min(1460,Math.max(40,p.x+dx/n*v));p.y=Math.min(1470,Math.max(110,p.y+dy/n*v));
-  hito.forEach(h=>{const a=p.x-h.x,b=(p.y-h.y)*1.0,q=Math.hypot(a,b)||1;if(q<78){p.x=h.x+a/q*78;p.y=h.y+b/q*78}});let c=null,m=108;hito.forEach(h=>{const q=Math.hypot(h.x-p.x,h.y-p.y);if(q<m){m=q;c=h}});if(c!=ima)hanasu(c);kaku()}}
+  hito.forEach(h=>{const a=p.x-h.x,b=(p.y-h.y)*1.0,q=Math.hypot(a,b)||1;if(q<78&&!(goal&&goal.h!=h&&Math.hypot(goal.x-h.x,goal.y-h.y)>=78)){p.x=h.x+a/q*78;p.y=h.y+b/q*78;}});let c=null,m=108;hito.forEach(h=>{const q=Math.hypot(h.x-p.x,h.y-p.y);if(q<m){m=q;c=h}});if(c!=ima)hanasu(c);kaku()}}
  requestAnimationFrame(koma)}
 const K={ArrowUp:'u',ArrowDown:'d',ArrowLeft:'l',ArrowRight:'r',w:'u',s:'d',a:'l',d:'r'};
 mado.addEventListener('keydown',e=>{if(K[e.key]){keys.add(K[e.key]);e.preventDefault()}});
@@ -283,7 +304,7 @@ document.querySelectorAll('#pad button').forEach(b=>{b.onpointerdown=e=>{e.stopP
 const saki=e=>{const r=mado.getBoundingClientRect();goal={x:Math.min(1460,Math.max(40,(e.clientX-r.left-scrX)/z)),y:Math.min(1470,Math.max(110,(e.clientY-r.top-scrY)/z))}};
 let osu=false;
 mado.addEventListener('pointerdown',e=>{if(e.target.closest('#serifu,#pad'))return;mado.focus({preventScroll:true});const b=e.target.closest('.hito');
- if(b){const h=hito.find(o=>'h-'+o.id==b.id);goal={x:h.x+(p.x<h.x?-84:84),y:h.y+4};if(h==ima)hanasu(h);return}osu=true;saki(e)});
+ if(b){const h=hito.find(o=>'h-'+o.id==b.id);goal={x:h.x,y:h.y+4,h};if(h==ima)hanasu(h);return}osu=true;saki(e)});
 mado.addEventListener('pointermove',e=>{if(osu)saki(e)});addEventListener('pointerup',()=>osu=false);addEventListener('pointercancel',()=>osu=false);
 $('stbtn').onclick=()=>$('status').showModal();$('stx').onclick=()=>$('status').close();
 $('status').onclick=e=>{if(e.target==$('status'))$('status').close()};
