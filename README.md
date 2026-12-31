@@ -9,6 +9,7 @@ https://field-folk.github.io/ の原本。`main` に入れると、一分ほど�
 - 能登のページの写真六枚と、共有したときの画像は、歌の千羽鶴の置き場所（horideee/numaken-homepage の `senbazuru/photos/`）から読んでいる。
 - 千羽鶴サイトの「能登の写真」へは `#noto-shashin-2024-05` のような形で、その回へとぶ。
 - 前の置き場所 https://horideee.github.io/numaken-homepage/noto-koshigaya-chiba/ からは、ここへ転送している。
+- ひらかれた数は `hp-kazu.js`（horideee/numaken-homepage）で数える。https://numaken.goatcounter.com/ の `/field-folk/…`。
 
 ## 手書きのキャラ
 
